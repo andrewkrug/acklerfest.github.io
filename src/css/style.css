@@ -6,55 +6,57 @@
 }
 
 :root {
-  /* Winter 2026 "Sleigh Overflow" palette — winter dusk: mulled wine, spruce teal, amber — light mode */
-  --primary-red: #8C3041;
-  --primary-green: #275D5B;
-  --accent-gold: #C9872E;
-  --accent-ice: #8FB3C9;
-  --bg-page: #F6EFE3;
-  --bg-card: #FFFDF8;
-  --bg-card-alt: #F3EEE2;
-  --text-primary: #33292E;
-  --text-secondary: #6A5C62;
-  --border-soft: rgba(140, 48, 65, 0.22);
-  --shadow-color: rgba(51, 41, 46, 0.08);
-  --shadow-heavy: rgba(51, 41, 46, 0.16);
-  --gradient-festive: linear-gradient(150deg, #46263E 0%, #8C3041 55%, #B06A28 100%);
-  --gradient-warm: linear-gradient(135deg, #C9872E 0%, #8C3041 100%);
-  --gradient-cool: linear-gradient(135deg, #275D5B 0%, #8FB3C9 100%);
-  --white-overlay: rgba(255, 253, 248, 0.95);
-  --countdown-card-bg: rgba(255, 253, 248, 0.95);
+  /* Summer 2027 "Grill Overflow" palette — golden-hour ranch: sunset coral, grass green, sunflower gold, sky teal — light mode */
+  --primary-red: #C4472F;
+  --primary-green: #2E6B3F;
+  --accent-gold: #D49A1E;
+  --accent-ice: #3E96A8;
+  --bg-page: #FBF3E2;
+  --bg-card: #FFFDF6;
+  --bg-card-alt: #F8EED8;
+  --text-primary: #2D2A24;
+  --text-secondary: #645B4C;
+  --border-soft: rgba(196, 71, 47, 0.22);
+  --shadow-color: rgba(45, 42, 36, 0.08);
+  --shadow-heavy: rgba(45, 42, 36, 0.16);
+  --gradient-festive: linear-gradient(150deg, #1F5F73 0%, #C4472F 55%, #E9A33A 100%);
+  --gradient-warm: linear-gradient(135deg, #E0A526 0%, #C4472F 100%);
+  --gradient-text: linear-gradient(150deg, #1F5F73 0%, #C4472F 55%, #D98A1F 100%);
+  --gradient-cool: linear-gradient(135deg, #2E6B3F 0%, #3E96A8 100%);
+  --white-overlay: rgba(255, 253, 246, 0.95);
+  --countdown-card-bg: rgba(255, 253, 246, 0.95);
   --countdown-card-border: #fff;
-  --faq-bg: #F7F0E1;
-  --conduct-bg: #EFEEE4;
-  --lodging-card-text: #33292E;
-  --footer-bg: #FFFDF8;
+  --faq-bg: #FAF0D9;
+  --conduct-bg: #EEF0DF;
+  --lodging-card-text: #2D2A24;
+  --footer-bg: #FFFDF6;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary-red: #D97B8C;
-    --primary-green: #6FB3AE;
-    --accent-gold: #DBA54E;
-    --accent-ice: #9CC0D8;
-    --bg-page: #1C1420;
-    --bg-card: #271C2B;
-    --bg-card-alt: #2F2233;
-    --text-primary: #F1EAF0;
-    --text-secondary: #C2B2BD;
-    --border-soft: rgba(217, 123, 140, 0.2);
+    --primary-red: #F08A6C;
+    --primary-green: #7FC49A;
+    --accent-gold: #F2B84B;
+    --accent-ice: #7CC3D1;
+    --bg-page: #101C1E;
+    --bg-card: #172629;
+    --bg-card-alt: #1D3033;
+    --text-primary: #F3EEE0;
+    --text-secondary: #B9C4BC;
+    --border-soft: rgba(240, 138, 108, 0.2);
     --shadow-color: rgba(0, 0, 0, 0.25);
     --shadow-heavy: rgba(0, 0, 0, 0.4);
-    --gradient-festive: linear-gradient(150deg, #341C30 0%, #7A2A3C 55%, #9C5E22 100%);
-    --gradient-warm: linear-gradient(135deg, #DBA54E 0%, #7A2A3C 100%);
-    --gradient-cool: linear-gradient(135deg, #1F4A48 0%, #4E7C99 100%);
-    --white-overlay: rgba(39, 28, 43, 0.95);
-    --countdown-card-bg: rgba(39, 28, 43, 0.95);
-    --countdown-card-border: #2F2233;
-    --faq-bg: #2F2233;
-    --conduct-bg: #2F2233;
-    --lodging-card-text: #F1EAF0;
-    --footer-bg: #271C2B;
+    --gradient-festive: linear-gradient(150deg, #0F3B4A 0%, #A33B2B 55%, #B9791F 100%);
+    --gradient-warm: linear-gradient(135deg, #F2B84B 0%, #E0603F 100%);
+    --gradient-text: linear-gradient(150deg, #F2B84B 0%, #F08A6C 55%, #7CC3D1 100%);
+    --gradient-cool: linear-gradient(135deg, #1F5A3A 0%, #2E7A8C 100%);
+    --white-overlay: rgba(23, 38, 41, 0.95);
+    --countdown-card-bg: rgba(23, 38, 41, 0.95);
+    --countdown-card-border: #1D3033;
+    --faq-bg: #1D3033;
+    --conduct-bg: #1D3033;
+    --lodging-card-text: #F3EEE0;
+    --footer-bg: #172629;
   }
 }
 
@@ -64,14 +66,14 @@ body {
   color: var(--text-primary);
   background: var(--bg-page);
   background-image:
-    radial-gradient(circle at 20% 50%, rgba(140, 48, 65, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(39, 93, 91, 0.07) 0%, transparent 50%),
-    radial-gradient(circle at 50% 20%, rgba(201, 135, 46, 0.06) 0%, transparent 50%);
+    radial-gradient(circle at 20% 50%, rgba(196, 71, 47, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(46, 107, 63, 0.07) 0%, transparent 50%),
+    radial-gradient(circle at 50% 20%, rgba(212, 154, 30, 0.06) 0%, transparent 50%);
   min-height: 100vh;
   position: relative;
 }
 
-/* Subtle snowfall sparkle effect */
+/* Subtle firefly sparkle effect */
 body::before {
   content: '';
   position: fixed;
@@ -80,11 +82,11 @@ body::before {
   right: 0;
   bottom: 0;
   background-image:
-    radial-gradient(2px 2px at 15% 25%, rgba(201, 135, 46, 0.45), transparent),
-    radial-gradient(2px 2px at 55% 65%, rgba(255, 255, 255, 0.55), transparent),
-    radial-gradient(1px 1px at 45% 45%, rgba(143, 179, 201, 0.4), transparent),
-    radial-gradient(1px 1px at 75% 15%, rgba(255, 255, 255, 0.45), transparent),
-    radial-gradient(2px 2px at 85% 55%, rgba(201, 135, 46, 0.3), transparent);
+    radial-gradient(2px 2px at 15% 25%, rgba(212, 154, 30, 0.45), transparent),
+    radial-gradient(2px 2px at 55% 65%, rgba(250, 232, 140, 0.6), transparent),
+    radial-gradient(1px 1px at 45% 45%, rgba(62, 150, 168, 0.4), transparent),
+    radial-gradient(1px 1px at 75% 15%, rgba(250, 232, 140, 0.5), transparent),
+    radial-gradient(2px 2px at 85% 55%, rgba(212, 154, 30, 0.3), transparent);
   background-size: 200% 200%;
   opacity: 0.4;
   pointer-events: none;
@@ -105,8 +107,8 @@ body::before {
   padding: 50px 30px;
   background: var(--bg-card);
   background-image:
-    linear-gradient(45deg, rgba(140, 48, 65, 0.04) 25%, transparent 25%),
-    linear-gradient(-45deg, rgba(39, 93, 91, 0.04) 25%, transparent 25%);
+    linear-gradient(45deg, rgba(196, 71, 47, 0.04) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(46, 107, 63, 0.04) 25%, transparent 25%);
   background-size: 60px 60px;
   border-radius: 25px;
   margin-bottom: 40px;
@@ -151,7 +153,7 @@ body::before {
 .title {
   font-size: 4.5rem;
   font-weight: 900;
-  background: var(--gradient-festive);
+  background: var(--gradient-text);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -203,7 +205,7 @@ body::before {
   margin-top: 20px;
   transition: all 0.3s ease;
   box-shadow:
-    0 8px 25px rgba(140, 48, 65, 0.35),
+    0 8px 25px rgba(196, 71, 47, 0.35),
     0 0 0 4px var(--bg-card),
     0 0 0 6px var(--accent-gold);
   text-transform: uppercase;
@@ -215,10 +217,10 @@ body::before {
 .hero-cta-button:hover {
   transform: translateY(-5px) scale(1.05);
   box-shadow:
-    0 12px 35px rgba(140, 48, 65, 0.45),
+    0 12px 35px rgba(196, 71, 47, 0.45),
     0 0 0 4px var(--bg-card),
     0 0 0 6px var(--accent-gold),
-    0 0 30px rgba(201, 135, 46, 0.4);
+    0 0 30px rgba(212, 154, 30, 0.4);
   background: #762837;
 }
 
@@ -293,7 +295,7 @@ section li {
 }
 
 .countdown-section::before {
-  content: '\2744';
+  content: '\2600';
   position: absolute;
   font-size: 15rem;
   opacity: 0.08;
@@ -348,7 +350,7 @@ section li {
   font-size: 3.5rem;
   font-weight: 900;
   display: block;
-  background: var(--gradient-festive);
+  background: var(--gradient-text);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -515,7 +517,7 @@ section li {
   box-shadow:
     0 12px 35px rgba(0, 0, 0, 0.2),
     0 0 0 3px white,
-    0 0 20px rgba(201, 135, 46, 0.4);
+    0 0 20px rgba(212, 154, 30, 0.4);
   background: #B3741F;
 }
 

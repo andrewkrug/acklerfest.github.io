@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AcklerFest//EN
+BEGIN:VEVENT
+DTSTART:20270606T230000Z
+DTEND:20270607T063000Z
+SUMMARY:AcklerFest Summer 2027 – Grill Overflow
+DESCRIPTION:The AcklerFest summer party! Pot luck – bring food and drinks\, the grill will be going. Karaoke\, cornhole and a firepit at dusk. Kids can pet the horse from 2pm.
+LOCATION:1075 Washburn Lane\, Medford\, OR 97501
+URL:https://acklerfest.ing
+END:VEVENT
+END:VCALENDAR
