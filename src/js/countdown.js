@@ -1,5 +1,7 @@
 // Countdown to June 6, 2027 at 4:00 PM PDT
 const eventDate = new Date('2027-06-06T16:00:00-07:00').getTime();
+// Party ends at 11:30 PM PDT
+const eventEnd = new Date('2027-06-06T23:30:00-07:00').getTime();
 
 function updateCountdown() {
   const now = new Date().getTime();
@@ -10,8 +12,12 @@ function updateCountdown() {
   // children are replaced here, so getElementById('days') etc. are null
   // on subsequent ticks and would throw a TypeError every second.
   if (distance < 0) {
-    document.getElementById('countdown').innerHTML = "<h3>The party has started!</h3>";
-    clearInterval(timer);
+    const over = now > eventEnd;
+    document.getElementById('countdown').innerHTML = over
+      ? '<div class="countdown-over"><h3>That\u2019s a wrap \u2014 thanks for coming!</h3><p>Watch this page for the next AcklerFest.</p></div>'
+      : '<div class="countdown-over"><h3>The party has started!</h3><p>Come on over \u2014 the grill is hot.</p></div>';
+    // Once it's underway, keep ticking so the message flips to "wrap" without a reload.
+    if (over) clearInterval(timer);
     return;
   }
 

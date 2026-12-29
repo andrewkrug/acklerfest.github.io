@@ -6,57 +6,64 @@
 }
 
 :root {
-  /* Summer 2027 "Grill Overflow" palette — golden-hour ranch: sunset coral, grass green, sunflower gold, sky teal — light mode */
-  --primary-red: #C4472F;
-  --primary-green: #2E6B3F;
-  --accent-gold: #D49A1E;
-  --accent-ice: #3E96A8;
-  --bg-page: #FBF3E2;
-  --bg-card: #FFFDF6;
-  --bg-card-alt: #F8EED8;
-  --text-primary: #2D2A24;
-  --text-secondary: #645B4C;
-  --border-soft: rgba(196, 71, 47, 0.22);
-  --shadow-color: rgba(45, 42, 36, 0.08);
-  --shadow-heavy: rgba(45, 42, 36, 0.16);
-  --gradient-festive: linear-gradient(150deg, #1F5F73 0%, #C4472F 55%, #E9A33A 100%);
-  --gradient-warm: linear-gradient(135deg, #E0A526 0%, #C4472F 100%);
-  --gradient-text: linear-gradient(150deg, #1F5F73 0%, #C4472F 55%, #D98A1F 100%);
-  --gradient-cool: linear-gradient(135deg, #2E6B3F 0%, #3E96A8 100%);
-  --white-overlay: rgba(255, 253, 246, 0.95);
-  --countdown-card-bg: rgba(255, 253, 246, 0.95);
+  /* Summer 2027 "Grill Overflow" palette, sampled from the hero art: aged-paper cream, burnt-sienna horse and roof,
+     sage-teal evening sky, pine green, muted apricot sunset — light mode */
+  --primary-red: #A35934;
+  --primary-green: #3B5541;
+  --accent-gold: #C99645;
+  --accent-ice: #5A8A7C;
+  --bg-page: #F5E8CC;
+  --bg-card: #FFF8E8;
+  --bg-card-alt: #F3E5C4;
+  --text-primary: #33281F;
+  --text-secondary: #6A5640;
+  --border-soft: rgba(163, 89, 52, 0.24);
+  --shadow-color: rgba(51, 40, 31, 0.09);
+  --shadow-heavy: rgba(51, 40, 31, 0.18);
+  --gradient-festive: linear-gradient(160deg, #3F6A5C 0%, #B95A35 55%, #BF7A26 100%);
+  --gradient-warm: linear-gradient(135deg, #A8742A 0%, #94482A 100%);
+  --gradient-cool: linear-gradient(135deg, #3B5541 0%, #4A7A6C 100%);
+  --gradient-text: linear-gradient(150deg, #3B5541 0%, #A35934 55%, #B07A22 100%);
+  --white-overlay: rgba(255, 248, 232, 0.95);
+  --countdown-card-bg: rgba(255, 248, 232, 0.96);
   --countdown-card-border: #fff;
-  --faq-bg: #FAF0D9;
-  --conduct-bg: #EEF0DF;
-  --lodging-card-text: #2D2A24;
-  --footer-bg: #FFFDF6;
+  --faq-bg: #F4E6C6;
+  --conduct-bg: #E9ECD6;
+  --lodging-card-text: #33281F;
+  --footer-bg: #FFF8E8;
+  --venmo: #0069C2;
+  --cashapp: #00753A;
+  --focus-ring: #33281F;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary-red: #F08A6C;
-    --primary-green: #7FC49A;
-    --accent-gold: #F2B84B;
-    --accent-ice: #7CC3D1;
-    --bg-page: #101C1E;
-    --bg-card: #172629;
-    --bg-card-alt: #1D3033;
-    --text-primary: #F3EEE0;
-    --text-secondary: #B9C4BC;
-    --border-soft: rgba(240, 138, 108, 0.2);
+    --primary-red: #E59A6F;
+    --primary-green: #A3C79A;
+    --accent-gold: #E2B96A;
+    --accent-ice: #8FB8AA;
+    --bg-page: #1B211C;
+    --bg-card: #252E27;
+    --bg-card-alt: #2D3930;
+    --text-primary: #F6E8C8;
+    --text-secondary: #CBC1A5;
+    --border-soft: rgba(229, 154, 111, 0.22);
     --shadow-color: rgba(0, 0, 0, 0.25);
-    --shadow-heavy: rgba(0, 0, 0, 0.4);
-    --gradient-festive: linear-gradient(150deg, #0F3B4A 0%, #A33B2B 55%, #B9791F 100%);
-    --gradient-warm: linear-gradient(135deg, #F2B84B 0%, #E0603F 100%);
-    --gradient-text: linear-gradient(150deg, #F2B84B 0%, #F08A6C 55%, #7CC3D1 100%);
-    --gradient-cool: linear-gradient(135deg, #1F5A3A 0%, #2E7A8C 100%);
-    --white-overlay: rgba(23, 38, 41, 0.95);
-    --countdown-card-bg: rgba(23, 38, 41, 0.95);
-    --countdown-card-border: #1D3033;
-    --faq-bg: #1D3033;
-    --conduct-bg: #1D3033;
-    --lodging-card-text: #F3EEE0;
-    --footer-bg: #172629;
+    --shadow-heavy: rgba(0, 0, 0, 0.45);
+    --gradient-festive: linear-gradient(160deg, #27443B 0%, #8E4426 55%, #8F5C1A 100%);
+    --gradient-warm: linear-gradient(135deg, #C99645 0%, #A8522E 100%);
+    --gradient-cool: linear-gradient(135deg, #2F4A38 0%, #3F6B5E 100%);
+    --gradient-text: linear-gradient(150deg, #E9CD94 0%, #E59A6F 55%, #8FB8AA 100%);
+    --white-overlay: rgba(37, 46, 39, 0.95);
+    --countdown-card-bg: rgba(37, 46, 39, 0.96);
+    --countdown-card-border: #2D3930;
+    --faq-bg: #2D3930;
+    --conduct-bg: #2D3930;
+    --lodging-card-text: #F6E8C8;
+    --footer-bg: #252E27;
+    --venmo: #6BB6FF;
+    --cashapp: #4DE08A;
+    --focus-ring: #F6E8C8;
   }
 }
 
@@ -66,9 +73,9 @@ body {
   color: var(--text-primary);
   background: var(--bg-page);
   background-image:
-    radial-gradient(circle at 20% 50%, rgba(196, 71, 47, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(46, 107, 63, 0.07) 0%, transparent 50%),
-    radial-gradient(circle at 50% 20%, rgba(212, 154, 30, 0.06) 0%, transparent 50%);
+    radial-gradient(circle at 20% 50%, rgba(163, 89, 52, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(59, 85, 65, 0.07) 0%, transparent 50%),
+    radial-gradient(circle at 50% 20%, rgba(201, 150, 69, 0.06) 0%, transparent 50%);
   min-height: 100vh;
   position: relative;
 }
@@ -82,11 +89,11 @@ body::before {
   right: 0;
   bottom: 0;
   background-image:
-    radial-gradient(2px 2px at 15% 25%, rgba(212, 154, 30, 0.45), transparent),
+    radial-gradient(2px 2px at 15% 25%, rgba(201, 150, 69, 0.45), transparent),
     radial-gradient(2px 2px at 55% 65%, rgba(250, 232, 140, 0.6), transparent),
-    radial-gradient(1px 1px at 45% 45%, rgba(62, 150, 168, 0.4), transparent),
+    radial-gradient(1px 1px at 45% 45%, rgba(90, 138, 124, 0.4), transparent),
     radial-gradient(1px 1px at 75% 15%, rgba(250, 232, 140, 0.5), transparent),
-    radial-gradient(2px 2px at 85% 55%, rgba(212, 154, 30, 0.3), transparent);
+    radial-gradient(2px 2px at 85% 55%, rgba(201, 150, 69, 0.3), transparent);
   background-size: 200% 200%;
   opacity: 0.4;
   pointer-events: none;
@@ -107,8 +114,8 @@ body::before {
   padding: 50px 30px;
   background: var(--bg-card);
   background-image:
-    linear-gradient(45deg, rgba(196, 71, 47, 0.04) 25%, transparent 25%),
-    linear-gradient(-45deg, rgba(46, 107, 63, 0.04) 25%, transparent 25%);
+    linear-gradient(45deg, rgba(163, 89, 52, 0.04) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(59, 85, 65, 0.04) 25%, transparent 25%);
   background-size: 60px 60px;
   border-radius: 25px;
   margin-bottom: 40px;
@@ -178,7 +185,7 @@ body::before {
   font-style: italic;
   margin-top: 15px;
   padding: 15px 30px;
-  background: rgba(232, 145, 178, 0.08);
+  background: rgba(163, 89, 52, 0.08);
   border-left: 4px solid var(--primary-red);
   border-right: 4px solid var(--primary-green);
   border-radius: 8px;
@@ -205,7 +212,7 @@ body::before {
   margin-top: 20px;
   transition: all 0.3s ease;
   box-shadow:
-    0 8px 25px rgba(196, 71, 47, 0.35),
+    0 8px 25px rgba(163, 89, 52, 0.35),
     0 0 0 4px var(--bg-card),
     0 0 0 6px var(--accent-gold);
   text-transform: uppercase;
@@ -217,11 +224,11 @@ body::before {
 .hero-cta-button:hover {
   transform: translateY(-5px) scale(1.05);
   box-shadow:
-    0 12px 35px rgba(196, 71, 47, 0.45),
+    0 12px 35px rgba(163, 89, 52, 0.45),
     0 0 0 4px var(--bg-card),
     0 0 0 6px var(--accent-gold),
-    0 0 30px rgba(212, 154, 30, 0.4);
-  background: #762837;
+    0 0 30px rgba(201, 150, 69, 0.4);
+  background: #7E3F22;
 }
 
 /* Section Styles */
@@ -496,7 +503,7 @@ section li {
   display: inline-block;
   padding: 20px 60px;
   background: var(--accent-gold);
-  color: white;
+  color: #2A2118;
   text-decoration: none;
   border-radius: 50px;
   font-size: 1.4rem;
@@ -517,7 +524,7 @@ section li {
   box-shadow:
     0 12px 35px rgba(0, 0, 0, 0.2),
     0 0 0 3px white,
-    0 0 20px rgba(212, 154, 30, 0.4);
+    0 0 20px rgba(201, 150, 69, 0.4);
   background: #B3741F;
 }
 
@@ -527,16 +534,16 @@ section li {
 }
 
 .contact-info a {
-  color: var(--accent-gold);
+  color: #fff;
   text-decoration: none;
   font-weight: 700;
-  border-bottom: 2px solid var(--accent-gold);
+  border-bottom: 2px solid rgba(255,255,255,.7);
   transition: all 0.3s ease;
 }
 
 .contact-info a:hover {
-  color: white;
-  border-bottom-color: white;
+  color: #FEEBC7;
+  border-bottom-color: #FEEBC7;
 }
 
 /* Donations Section */
@@ -597,11 +604,11 @@ section li {
 }
 
 .venmo-button {
-  color: #008CFF;
+  color: var(--venmo);
 }
 
 .cashapp-button {
-  color: #00D54B;
+  color: var(--cashapp);
 }
 
 .payment-button:hover {
@@ -686,16 +693,16 @@ section li {
 }
 
 .lodging-contact a {
-  color: var(--accent-gold);
+  color: #fff;
   text-decoration: none;
-  border-bottom: 2px solid var(--accent-gold);
+  border-bottom: 2px solid rgba(255,255,255,.7);
   font-weight: 700;
   transition: all 0.3s ease;
 }
 
 .lodging-contact a:hover {
-  color: white;
-  border-bottom-color: white;
+  color: #FEEBC7;
+  border-bottom-color: #FEEBC7;
 }
 
 /* Directions Section */
@@ -1002,4 +1009,109 @@ section li {
   .countdown-number {
     font-size: 1.5rem;
   }
+}
+
+
+/* ---------------- UX layer ---------------- */
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 76px; }
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 18px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 2px solid var(--accent-gold);
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+
+/* Visible keyboard focus everywhere: a light ring plus a dark halo reads on cards and on the gradient sections alike */
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--focus-ring);
+  border-radius: 10px;
+}
+
+/* In-page navigation: the page is long, so jump links stay in reach */
+.quick-nav {
+  position: sticky;
+  top: 8px;
+  z-index: 20;
+  display: flex;
+  gap: 6px;
+  margin: 0 auto 30px;
+  padding: 8px;
+  max-width: 100%;
+  width: fit-content;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--white-overlay);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 2px solid var(--border-soft);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px var(--shadow-heavy);
+}
+.quick-nav::-webkit-scrollbar { display: none; }
+.quick-nav a {
+  flex: 0 0 auto;
+  padding: 9px 16px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 999px;
+}
+.quick-nav a:hover, .quick-nav a.is-current { background: var(--gradient-warm); color: #fff; }
+.quick-nav a.nav-rsvp { background: var(--primary-red); color: #fff; }
+
+/* Phones: the pre-register button follows you once the hero's own button has scrolled away */
+.sticky-cta {
+  display: none;
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 30;
+  padding: 14px 22px;
+  background: var(--primary-red);
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px var(--shadow-heavy), 0 0 0 3px var(--bg-card);
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.sticky-cta.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+
+.countdown-over h3 { font-size: 1.6rem; margin: 10px 0; }
+.countdown-over p { margin-top: 6px; }
+
+@media (max-width: 768px) {
+  .sticky-cta { display: inline-flex; }
+  .slogan { display: block; padding: 12px 18px; font-size: 1.15rem; }
+  .hero-cta-button { display: block; padding: 16px 24px; font-size: 1.25rem; }
+  .calendar-button { flex: 1 1 100%; justify-content: center; }
+  .payment-options { flex-direction: column; align-items: stretch; }
+  .quick-nav { top: 4px; margin-bottom: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .hero-cta-button:hover, .payment-button:hover { transform: none; }
 }

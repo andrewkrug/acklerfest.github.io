@@ -4,8 +4,8 @@
   "description": "AcklerFest Semi-Annual Celebration",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FBF3E2",
-  "theme_color": "#1F5F73",
+  "background_color": "#F5E8CC",
+  "theme_color": "#3F6A5C",
   "icons": [
     {
       "src": "/assets/icon-192.png",

@@ -3,6 +3,7 @@ layout: base.njk
 title: Home
 ---
 
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="container">
   <header class="hero">
     <div class="hero-image">
@@ -11,13 +12,25 @@ title: Home
     <h1 class="title">AcklerFest</h1>
     <p class="subtitle">Semi-Annual Celebration</p>
     <p class="slogan">"Grill Overflow — too much sizzle on the stack."</p>
-    <a href="https://forms.gle/48au9AieA8kwZRaw7" class="hero-cta-button" target="_blank" rel="noopener noreferrer">Pre-Register Now</a>
+    <a href="https://forms.gle/48au9AieA8kwZRaw7" class="hero-cta-button" id="hero-cta" target="_blank" rel="noopener noreferrer">Pre-Register Now</a>
   </header>
 
-  <section class="countdown-section">
+  <nav class="quick-nav" aria-label="Jump to a section">
+    <a href="#details">Details</a>
+    <a href="#about">About</a>
+    <a href="#stay">Stay</a>
+    <a href="#directions">Directions</a>
+    <a href="#downloads">Downloads</a>
+    <a href="#faq">FAQ</a>
+    <a href="#rsvp" class="nav-rsvp">Pre-register</a>
+  </nav>
+
+  <main id="main">
+
+  <section class="countdown-section" id="details">
     <h2>Next Event: Summer 2027 — "Grill Overflow"</h2>
     <p class="event-theme">A sun-soaked ranch cookout: the grill going, cornhole on the lawn, karaoke under the string lights, and a firepit at dusk!</p>
-    <div id="countdown" class="countdown">
+    <div id="countdown" class="countdown" role="timer" aria-label="Time until the party">
       <div class="countdown-item">
         <span id="days" class="countdown-number">--</span>
         <span class="countdown-label">Days</span>
@@ -43,7 +56,7 @@ title: Home
     </div>
   </section>
 
-  <section class="about-section">
+  <section class="about-section" id="about">
     <h2>About AcklerFest</h2>
     <p>This event is an open invitation event in memory of a party that Lynn Ackler used to throw. We host two amazing parties each year:</p>
     <ul>
@@ -67,7 +80,6 @@ title: Home
       <li>Grill &amp; Firepit</li>
       <li>Cornhole</li>
       <li>Surprises...</li>
-      <li>Kids can pet the horse from 2pm on!</li>
     </ul>
 
     <h3>Pot Luck - Food & Drinks</h3>
@@ -80,14 +92,14 @@ title: Home
     <p>If you plan to come empty-handed or prefer to donate instead of bringing items (especially practical if flying in), please consider contributing to help support the party via Venmo or Cash App.</p>
   </section>
 
-  <section class="register-section">
+  <section class="register-section" id="rsvp">
     <h2>Join Us!</h2>
     <p>Don't miss out on the fun! Pre-register for the next AcklerFest today.</p>
     <a href="https://forms.gle/48au9AieA8kwZRaw7" class="cta-button" target="_blank" rel="noopener noreferrer">Pre-Register Now</a>
     <p class="contact-info">Need more information? Call for a good time! <a href="tel:541-708-1002">541-708-1002</a></p>
   </section>
 
-  <section class="donations-section">
+  <section class="donations-section" id="donate">
     <h2>Support the Party</h2>
     <p>Coming empty-handed or flying in? Help offset costs by donating to support AcklerFest!</p>
     <div class="payment-options">
@@ -107,7 +119,7 @@ title: Home
     <p class="note">All contributions help make AcklerFest even better!</p>
   </section>
 
-  <section class="lodging-section">
+  <section class="lodging-section" id="stay">
     <h2>Overnight Accommodations</h2>
     <p>Coming from out of town? We have two guest spaces available for overnight stays!</p>
 
@@ -125,7 +137,7 @@ title: Home
     <p class="lodging-contact">Contact us to see if these might be right for you: <a href="tel:541-708-1002">541-708-1002</a></p>
   </section>
 
-  <section class="directions-section">
+  <section class="directions-section" id="directions">
     <h2>Directions</h2>
     <div class="location-info">
       <p class="address">
@@ -144,7 +156,7 @@ title: Home
     </div>
   </section>
 
-  <section class="invitation-section">
+  <section class="invitation-section" id="downloads">
     <h2>Download Invitation</h2>
     <p>Share the excitement! Download and share our official invitation.</p>
     <a href="/assets/summer_invite_2027.pdf" class="download-button" download>
@@ -190,7 +202,7 @@ title: Home
     </p>
   </section>
 
-  <section class="faq-section">
+  <section class="faq-section" id="faq">
     <h2>Frequently Asked Questions</h2>
 
     <div class="faq-item">
@@ -233,7 +245,11 @@ title: Home
     <p>Violence, threats, personal attacks, derogatory language, unwelcome sexual attention, and disruptive behavior will not be tolerated. Being drunk is fine, being rude is not.</p>
   </section>
 
+  </main>
+
   <footer class="footer">
     <p>&copy; 2027 AcklerFest. All rights reserved.</p>
   </footer>
 </div>
+
+<a class="sticky-cta" id="sticky-cta" href="https://forms.gle/48au9AieA8kwZRaw7" target="_blank" rel="noopener noreferrer">Pre-register</a>

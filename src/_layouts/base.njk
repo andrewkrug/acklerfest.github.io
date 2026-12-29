@@ -6,7 +6,7 @@
   <title>{{ title }} | AcklerFest</title>
   <link rel="stylesheet" href="/css/style.css">
   <link rel="manifest" href="/manifest.json">
-  <meta name="theme-color" content="#1F5F73">
+  <meta name="theme-color" content="#3F6A5C">
   <meta name="description" content="AcklerFest Summer 2027 — Grill Overflow. The AcklerFest summer cookout! June 6, 2027 in Medford, Oregon.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AcklerFest Summer 2027 — Grill Overflow">
@@ -43,6 +43,7 @@
 <body>
   {{ content | safe }}
   <script src="/js/countdown.js"></script>
+  <script src="/js/ux.js" defer></script>
   <script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('/sw.js');

@@ -1,8 +1,9 @@
-const CACHE_NAME = 'acklerfest-v3';
+const CACHE_NAME = 'acklerfest-v4';
 const ASSETS = [
   '/',
   '/css/style.css',
   '/js/countdown.js',
+  '/js/ux.js',
   '/assets/hero-image.png'
 ];
 
