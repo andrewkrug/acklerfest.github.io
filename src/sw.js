@@ -33,8 +33,14 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+        // Cache only successful responses: error pages (404/500) would
+        // otherwise be served from cache on later offline visits.
+        if (response.ok) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME)
+            .then(cache => cache.put(event.request, clone))
+            .catch(() => {}); // Quota/over-size failures must not reject unhandled.
+        }
         return response;
       })
       .catch(() => caches.match(event.request))
