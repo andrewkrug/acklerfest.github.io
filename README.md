@@ -92,11 +92,13 @@ This site automatically deploys to GitHub Pages via GitHub Actions when you push
 │   ├── css/
 │   │   └── style.css         # Main stylesheet
 │   ├── js/
-│   │   └── countdown.js      # Countdown timer logic
+│   │   ├── countdown.js      # Countdown timer logic
+│   │   └── ux.js             # Quick-nav highlighting and sticky pre-register button
 │   ├── assets/
 │   │   ├── hero-image.png    # Hero artwork
-│   │   ├── winter_invite_2026.pdf  # Downloadable invitation (linked from the page)
-│   │   ├── acklerfest-winter-2026.ics  # Apple Calendar download
+│   │   ├── summer_invite_2027.pdf  # Downloadable invitation (linked from the page)
+│   │   ├── acklerfest-summer-2027.ics  # Apple Calendar download
+│   │   ├── favicon-16.png / favicon-32.png / icon-192.png / icon-512.png  # Icons
 │   │   ├── participation.md  # Code of Conduct / participation guidelines
 │   │   └── social/           # Ready-to-post social media graphics
 │   ├── CNAME                 # Custom domain (acklerfest.ing)
